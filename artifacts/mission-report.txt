@@ -1,0 +1,8 @@
+Mission Control report
+commit=local
+run=local
+MISSION_NAME=divan
+CALLSIGN=arbuz
+PR_NUMBER=
+OXYGEN=21
+REACTOR_TEMP=42
